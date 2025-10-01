@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: solid black 25px;
+            text-align:center;
+            background-color: red;
+            color: blue;
+            width:30%;
+            margin: 30px;
+            height: 200px; 
+            padding: 80px;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-decoration: underline;">Css Box Model</h1>
+    <div class="container">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Assumenda iste nobis explicabo tenetur excepturi ratione reprehenderit magnam possimus, repellat accusantium voluptas sint vel beatae fugiat fugit, ipsum iusto architectodion </div>
+
+    
+</body>
+</html>
